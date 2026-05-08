@@ -1,0 +1,60 @@
+.welcome {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #ffffff;
+  letter-spacing: 0.1em;
+  font-family: "london";
+}
+タマン
+.heading {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 700;
+  color: #ff4500;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.2;
+}
+.description {
+  font-size: 0.85rem;
+  font-weight: 300;
+  color: #aaaaaa;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.7;
+  max-width: 300px;
+}
+タマン
+.counter-number {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.counter-label {
+  font-size: 0.65rem;
+  font-weight: 300;
+  color: #aaaaaa;
+  font-family: 'Poppins', sans-serif;
+}
+タマン
+.btn-hire {
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  background: #ff4500;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 25px;
+  border: none;
+}
+
+.btn-cv {
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  background: transparent;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 25px;
+  border: 2px solid #ffffff50;
+}
+
